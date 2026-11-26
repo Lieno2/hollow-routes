@@ -1,0 +1,10 @@
+{
+	"key.category.hollowroutes.main": "Hollow Routes",
+	"key.categories.hollowroutes.main": "Hollow Routes",
+	"key.hollowroutes.next": "Next waypoint",
+	"key.hollowroutes.prev": "Previous waypoint",
+	"key.hollowroutes.pause": "Pause / resume route",
+	"key.hollowroutes.menu": "Open settings",
+	"key.hollowroutes.editor": "Open route editor",
+	"key.hollowroutes.find_anchor": "Find anchor now"
+}

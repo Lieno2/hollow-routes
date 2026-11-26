@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "hollowroutes",
+	"version": "${version}",
+	"name": "Hollow Routes",
+	"description": "Position-relative waypoint routes for Crystal Hollows (Automaton farming, etc.). Stand on your anchor block, load a route, follow the steps.",
+	"authors": [],
+	"contact": {
+		"homepage": "https://github.com/Lieno2/hollow-routes",
+		"sources": "https://github.com/Lieno2/hollow-routes",
+		"issues": "https://github.com/Lieno2/hollow-routes/issues"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/hollowroutes/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.hollowroutes.HollowRoutes"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"oneconfig": "*"
+	}
+}
